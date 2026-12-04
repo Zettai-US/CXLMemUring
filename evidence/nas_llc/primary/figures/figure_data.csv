@@ -1,8 +1,8 @@
 benchmark,repeats,llc_miss_percent,minimum_percent,maximum_percent,review_required,status
-bt.D,0,,,,False,pending
-cg.D,0,,,,False,pending
+bt.D,1,77.29777241299634,77.29777241299634,77.29777241299634,True,verified
+cg.D,1,21.36068184843366,21.36068184843366,21.36068184843366,True,verified
 ep.E,0,,,,False,pending
-ft.D,0,,,,False,pending
+ft.D,1,10.55499918683796,10.55499918683796,10.55499918683796,False,verified
 is.D,1,67.64683981510302,67.64683981510302,67.64683981510302,True,verified
 lu.D,0,,,,False,pending
 mg.D,1,93.95734731112096,93.95734731112096,93.95734731112096,True,verified

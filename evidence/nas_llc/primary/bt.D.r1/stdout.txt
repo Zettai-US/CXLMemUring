@@ -1,0 +1,69 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - BT Benchmark
+
+ No input file inputbt.data. Using compiled defaults
+ Size:  408x 408x 408
+ Iterations:  250       dt:   0.0000200
+ Number of available threads:    24
+
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Time step  220
+ Time step  240
+ Verification being performed for class D
+ accuracy setting for epsilon =  0.1000000000000E-07
+ Comparison of RMS-norms of residual
+           1 0.2533188551738E+05 0.2533188551738E+05 0.1414584446360E-12
+           2 0.2346393716980E+04 0.2346393716980E+04 0.8779453697852E-13
+           3 0.6294554366904E+04 0.6294554366904E+04 0.8091391436235E-14
+           4 0.5352565376030E+04 0.5352565376030E+04 0.8784736435398E-13
+           5 0.3905864038618E+05 0.3905864038618E+05 0.7283662203850E-13
+ Comparison of RMS-norms of solution error
+           1 0.3100009377557E+03 0.3100009377557E+03 0.1270721616384E-12
+           2 0.2424086324913E+02 0.2424086324913E+02 0.1516884369904E-12
+           3 0.7782212022645E+02 0.7782212022645E+02 0.4181697594864E-13
+           4 0.6835623860116E+02 0.6835623860116E+02 0.3783671558141E-13
+           5 0.6065737200368E+03 0.6065737200368E+03 0.2174125376699E-13
+ Verification Successful
+
+
+ BT Benchmark Completed.
+ Class           =                        D
+ Size            =            408x 408x 408
+ Iterations      =                      250
+ Time in seconds =                  1188.39
+ Total threads   =                       24
+ Avail threads   =                       24
+ Mop/s total     =                 49088.26
+ Mop/s/thread    =                  2045.34
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = /root/CXLMemUring/build/nas-llc-smt0/nas_ll...
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -march=native -fopenmp
+    FLINKFLAGS   = $(FFLAGS) -Wl,--wrap=timer_start_,--wrap=ti...
+    RAND         = (none)
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+

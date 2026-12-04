@@ -1,14 +1,11 @@
 {
-  "source": "/tmp/cxlmemuring-nas-publish-03x2e9zh/evidence/nas_llc/primary",
-  "runs_sha256": "5ad03416611ad312dae65eb9202c7f06aa674b2946083eee6a8da859cd509227",
-  "completed_workloads": 2,
+  "source": "/tmp/nas-llc-refresh-h3n_ezpf/primary",
+  "runs_sha256": "32596584fe7b87f3f234eb22fee55a2c0e0fdcb85205553bec9d923e3d256fca",
+  "completed_workloads": 5,
   "expected_workloads": 9,
   "aggregation": "sum(misses)/sum(accesses); not mean of per-CCX percentages",
   "pending": [
-    "bt.D",
-    "cg.D",
     "ep.E",
-    "ft.D",
     "lu.D",
     "sp.D",
     "ua.D"
