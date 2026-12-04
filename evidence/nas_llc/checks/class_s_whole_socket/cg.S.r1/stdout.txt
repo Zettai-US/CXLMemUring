@@ -1,0 +1,62 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - CG Benchmark
+
+ Size:        1400
+ Iterations:                     15
+ Number of available threads:    24
+
+ Initialization time =           0.004 seconds
+
+   iteration           ||r||                 zeta
+        1       0.13703611012629E-12     9.9986441579140
+        2       0.21128077376532E-14     8.5733279203222
+        3       0.20817734490585E-14     8.5954510374058
+        4       0.19193527679395E-14     8.5969972340738
+        5       0.18946896885357E-14     8.5971549151767
+        6       0.20121675784098E-14     8.5971744311608
+        7       0.19303655985174E-14     8.5971770704913
+        8       0.18978426459054E-14     8.5971774440630
+        9       0.20679265777977E-14     8.5971774983942
+       10       0.17761433544167E-14     8.5971775064409
+       11       0.18297408890662E-14     8.5971775076486
+       12       0.17909119711232E-14     8.5971775078318
+       13       0.18130416902499E-14     8.5971775078598
+       14       0.17816962066623E-14     8.5971775078641
+       15       0.18727769600576E-14     8.5971775078648
+ Benchmark completed 
+ VERIFICATION SUCCESSFUL 
+ Zeta is     0.8597177507865E+01
+ Error is    0.1033104665906E-14
+
+
+ CG Benchmark Completed.
+ Class           =                        S
+ Size            =                     1400
+ Iterations      =                       15
+ Time in seconds =                     0.03
+ Total threads   =                       24
+ Avail threads   =                       24
+ Mop/s total     =                  2175.25
+ Mop/s/thread    =                    90.64
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = /root/CXLMemUring/build/nas-llc/nas_llc_hook.o
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -march=native -fopenmp
+    FLINKFLAGS   = $(FFLAGS) -Wl,--wrap=timer_start_,--wrap=ti...
+    RAND         = randi8
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+

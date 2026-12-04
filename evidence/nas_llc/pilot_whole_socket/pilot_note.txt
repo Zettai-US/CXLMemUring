@@ -1,0 +1,1 @@
+Pilot run retained for MG-D verification. Subsequent workloads cancelled before execution to use the SMT0-filtered collector. See active_job.json in the parent directory for the primary sweep.

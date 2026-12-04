@@ -1,0 +1,18 @@
+benchmark,class,main_array_bytes,main_array_gib,kind,source
+BT,D,11466108864,10.67864602804184,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/BT/
+BT,E,178632689760,166.36465653777122,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/BT/
+CG,D,17898000084,16.66881151869893,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/CG/
+CG,E,160884000088,149.83490117639303,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/CG/
+EP,D,25167824,0.02343936264514923,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/EP/
+EP,E,25167824,0.02343936264514923,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/EP/
+FT,D,85941288960,80.0390625,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/FT/
+FT,E,687362539520,640.15625,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/FT/
+IS,D,35433480192,33.0,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/IS/
+IS,E,566935683072,528.0,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/IS/
+LU,D,9284777728,8.647123098373413,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/LU/
+LU,E,144624127264,134.6917145550251,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/LU/
+MG,D,28409113536,26.45804876089096,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/MG/
+MG,E,226531748928,210.97413164377213,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/MG/
+SP,D,12012114048,11.187152981758118,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/SP/
+SP,E,187139008320,174.28678303956985,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/SP/
+UA,D,7784230400,7.249629497528076,"Source-derived main arrays; excludes runtime, stacks and additional workspace",NPB3.4.2/NPB3.4-OMP/UA/

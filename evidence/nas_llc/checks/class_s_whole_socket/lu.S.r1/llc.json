@@ -1,0 +1,12 @@
+{
+  "scope": "system-wide shared L3 during NPB timed region",
+  "event": "amd_l3/event=0x04,umask=0xff/ and umask=0x01",
+  "seconds": 0.011672819,
+  "max_rss_kib_at_roi_end": 4112,
+  "ccx": [
+    {"cpu": 0, "enabled_ns": 11695195, "running_ns": 11695195, "accesses": 919123, "misses": 838595},
+    {"cpu": 6, "enabled_ns": 11694144, "running_ns": 11694144, "accesses": 711124, "misses": 701289},
+    {"cpu": 12, "enabled_ns": 11693724, "running_ns": 11693724, "accesses": 350283, "misses": 341582},
+    {"cpu": 18, "enabled_ns": 11693053, "running_ns": 11693053, "accesses": 369306, "misses": 362278}
+  ]
+}

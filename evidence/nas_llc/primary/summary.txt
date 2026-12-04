@@ -1,0 +1,18 @@
+NAS LLC measurements: PARTIAL SNAPSHOT
+Completed records: 2 / 9
+Current workload: none
+
+Scope: SMT0-origin coherent L3 request miss ratio during standard NPB timed region; CPUs 0-23
+Ratio: 100 * sum(L3 misses) / sum(coherent L3 requests).
+SMT1 sibling-thread counts are retained separately in each llc.json.
+Idle controls are not subtracted. Other work on CPUs 0-23 can still contribute.
+
+Benchmark  Rep  Verified   L3 miss %  Peak RSS GiB  Idle access %  Idle miss %  Screen pass
+is.D         1 True          67.647        32.998          2.432        0.563 False
+mg.D         1 True          93.957        26.459          2.988        0.879 False
+
+Use stdout.txt to inspect standard NAS verification; llc.json contains raw per-CCX counts.
+Peak RSS is measured across the full process. NUMA placement is sampled during the timed region.
+Screen requires valid counters, verification/class/thread match, zero swap, >=99% CXL anonymous
+pages, and both idle estimates below 1%. Inspect flagged rows before using them in the paper.
+Repetitions requested: 1. One repetition does not establish run-to-run variability.

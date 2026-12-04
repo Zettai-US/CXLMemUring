@@ -1,0 +1,82 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - BT Benchmark
+
+ No input file inputbt.data. Using compiled defaults
+ Size:   24x  24x  24
+ Iterations:  200       dt:   0.0008000
+ Number of available threads:     4
+
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Verification being performed for class W
+ accuracy setting for epsilon =  0.1000000000000E-07
+ Comparison of RMS-norms of residual
+           1 0.1125590409344E+03 0.1125590409344E+03 0.3181561746176E-13
+           2 0.1180007595731E+02 0.1180007595731E+02 0.2092474671942E-12
+           3 0.2710329767846E+02 0.2710329767846E+02 0.1034225106416E-12
+           4 0.2469174937669E+02 0.2469174937669E+02 0.2561110698068E-13
+           5 0.2638427874317E+03 0.2638427874317E+03 0.8725493261621E-13
+ Comparison of RMS-norms of solution error
+           1 0.4419655736008E+01 0.4419655736008E+01 0.1065093280017E-13
+           2 0.4638531260002E+00 0.4638531260002E+00 0.6187144934008E-13
+           3 0.1011551749967E+01 0.1011551749967E+01 0.1290712291291E-12
+           4 0.9235878729944E+00 0.9235878729944E+00 0.1610782142661E-13
+           5 0.1018045837718E+02 0.1018045837718E+02 0.4571557337399E-12
+ Verification Successful
+
+
+ BT Benchmark Completed.
+ Class           =                        W
+ Size            =             24x  24x  24
+ Iterations      =                      200
+ Time in seconds =              0.322283490
+ Total threads   =                        4
+ Avail threads   =                        4
+ Mop/s total     =                 23950.23
+ Mop/s/thread    =                  5987.56
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = (none)
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -fopenmp -fno-omit-frame-pointer
+    FLINKFLAGS   = $(FFLAGS)
+    RAND         = (none)
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+
+  SECTION   Time (secs)
+  total   :    0.322  (100.00%)
+  rhsx    :    0.007  (  2.15%)
+  rhsy    :    0.006  (  1.71%)
+  rhsz    :    0.006  (  1.77%)
+  rhs     :    0.034  ( 10.49%)
+    -->  sub-rhs:    0.018  (  5.63%)
+    --> rest-rhs:    0.016  (  4.87%)
+  xsolve  :    0.092  ( 28.64%)
+  ysolve  :    0.093  ( 28.97%)
+  zsolve  :    0.097  ( 30.24%)
+  redist1 :    0.000  (  0.00%)
+  solsubs :    0.121  ( 37.60%)
+    --> rest-sol:    0.162  ( 50.24%)
+  add     :    0.005  (  1.70%)

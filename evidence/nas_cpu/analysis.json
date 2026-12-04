@@ -1,0 +1,49 @@
+{
+  "cpu_groups": 18,
+  "verified_cpu_trials": 54,
+  "embedded_speedup_mismatches": 49,
+  "plot_mapping_disagreements": [
+    {
+      "benchmark": "ep",
+      "plot_py_speedup": 1.73,
+      "plot1_py_speedup": 1.46,
+      "agrees": false
+    },
+    {
+      "benchmark": "mg",
+      "plot_py_speedup": 1.58,
+      "plot1_py_speedup": 1.73,
+      "agrees": false
+    },
+    {
+      "benchmark": "cg",
+      "plot_py_speedup": 1.62,
+      "plot1_py_speedup": 1.66,
+      "agrees": false
+    },
+    {
+      "benchmark": "is",
+      "plot_py_speedup": 1.66,
+      "plot1_py_speedup": 1.57,
+      "agrees": false
+    },
+    {
+      "benchmark": "ft",
+      "plot_py_speedup": 1.64,
+      "plot1_py_speedup": 1.62,
+      "agrees": false
+    },
+    {
+      "benchmark": "bt",
+      "plot_py_speedup": 1.55,
+      "plot1_py_speedup": 1.58,
+      "agrees": false
+    }
+  ],
+  "counter_warning": "Generic cache-misses are not a dependent-access count; no chain lengths are measured",
+  "causal_limit": "These CPU-only runs do not establish a CIRA speedup or a CXL-versus-local comparison",
+  "amdahl_bound": "f >= 1 - 1/S assumes unchanged unaffected time and zero overhead with infinite acceleration; use same-run wall-time coverage, not PMU percentages",
+  "incomplete_datasets": [
+    "local_w_timing"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "SMT0-origin coherent L3 requests during NPB timed region; SMT1 counted separately",
+  "event": "amd_l3/event=0x04,umask=0xff/ and umask=0x01",
+  "seconds": 0.009113182,
+  "max_rss_kib_at_roi_end": 28192,
+  "ccx": [
+    {"cpu": 0, "enabled_ns": 9171429, "running_ns": 9171429, "accesses": 1295066, "misses": 10041, "smt1_accesses": 50435, "smt1_misses": 7141},
+    {"cpu": 6, "enabled_ns": 9164699, "running_ns": 9164699, "accesses": 1182619, "misses": 9235, "smt1_accesses": 1079, "smt1_misses": 1},
+    {"cpu": 12, "enabled_ns": 9163888, "running_ns": 9163888, "accesses": 1213263, "misses": 6072, "smt1_accesses": 970, "smt1_misses": 0},
+    {"cpu": 18, "enabled_ns": 9169897, "running_ns": 9169897, "accesses": 1139163, "misses": 7632, "smt1_accesses": 26809, "smt1_misses": 5696}
+  ]
+}

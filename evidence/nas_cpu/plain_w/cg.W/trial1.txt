@@ -1,0 +1,62 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - CG Benchmark
+
+ Size:        7000
+ Iterations:                     15
+ Number of available threads:     4
+
+ Initialization time =           0.016 seconds
+
+   iteration           ||r||                 zeta
+        1       0.17267480406993E-12    11.9997003727381
+        2       0.22480683962301E-14    10.3457275664058
+        3       0.22363049658615E-14    10.3617880137963
+        4       0.22223107339321E-14    10.3625416284965
+        5       0.22328634630045E-14    10.3625905854467
+        6       0.21394899878384E-14    10.3625946467087
+        7       0.21900087544703E-14    10.3625950398342
+        8       0.20801350254116E-14    10.3625950817269
+        9       0.20960138377585E-14    10.3625950864815
+       10       0.21469552128285E-14    10.3625950870452
+       11       0.20648921519217E-14    10.3625950871141
+       12       0.21077129283283E-14    10.3625950871227
+       13       0.21068466476771E-14    10.3625950871238
+       14       0.20012437787474E-14    10.3625950871240
+       15       0.19951557068548E-14    10.3625950871240
+ Benchmark completed 
+ VERIFICATION SUCCESSFUL 
+ Zeta is     0.1036259508712E+02
+ Error is    0.3428401523876E-15
+
+
+ CG Benchmark Completed.
+ Class           =                        W
+ Size            =                     7000
+ Iterations      =                       15
+ Time in seconds =              0.037864599
+ Total threads   =                        4
+ Avail threads   =                        4
+ Mop/s total     =                 11108.79
+ Mop/s/thread    =                  2777.20
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = (none)
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -fopenmp -fno-omit-frame-pointer
+    FLINKFLAGS   = $(FFLAGS)
+    RAND         = randi8
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+

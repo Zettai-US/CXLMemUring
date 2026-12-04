@@ -1,0 +1,56 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - FT Benchmark
+
+ Size                :  128x 128x  32
+ Iterations                  :      6
+ Number of available threads :      4
+
+ T =    1     Checksum =    5.673612178944D+02    5.293246849175D+02
+ T =    2     Checksum =    5.631436885271D+02    5.282149986629D+02
+ T =    3     Checksum =    5.594024089970D+02    5.270996558037D+02
+ T =    4     Checksum =    5.560698047020D+02    5.260027904925D+02
+ T =    5     Checksum =    5.530898991250D+02    5.249400845633D+02
+ T =    6     Checksum =    5.504159734538D+02    5.239212247086D+02
+ Result verification successful
+ class = W
+
+
+ FT Benchmark Completed.
+ Class           =                        W
+ Size            =            128x 128x  32
+ Iterations      =                        6
+ Time in seconds =              0.017859335
+ Total threads   =                        4
+ Avail threads   =                        4
+ Mop/s total     =                 20867.11
+ Mop/s/thread    =                  5216.78
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = (none)
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -fopenmp -fno-omit-frame-pointer
+    FLINKFLAGS   = $(FFLAGS)
+    RAND         = randi8
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+
+ timer  1(          total ) :   0.0179 (100.00%)
+ timer  2(          setup ) :   0.0006 (  3.13%)
+ timer  3(            fft ) :   0.0163 ( 91.46%)
+ timer  4(         evolve ) :   0.0008 (  4.63%)
+ timer  5(       checksum ) :   0.0001 (  0.67%)
+ timer  6(           fftx ) :   0.0058 ( 32.27%)
+ timer  7(           ffty ) :   0.0059 ( 33.00%)
+ timer  8(           fftz ) :   0.0047 ( 26.18%)

@@ -1,0 +1,59 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - EP Benchmark
+
+ Number of random numbers generated:       536870912
+ Number of available threads:                      4
+
+EP Benchmark Results:
+
+CPU Time =     0.809
+N = 2^   28
+No. Gaussian Pairs =     210832767.
+Sums =     1.682235632304655D+08    1.682195123368336D+08
+Counts:
+  0      98257395.
+  1      93827014.
+  2      17611549.
+  3       1110028.
+  4         26536.
+  5           245.
+  6             0.
+  7             0.
+  8             0.
+  9             0.
+
+
+ EP Benchmark Completed.
+ Class           =                        A
+ Size            =                536870912
+ Iterations      =                        0
+ Time in seconds =              0.809160787
+ Total threads   =                        4
+ Avail threads   =                        4
+ Mop/s total     =                   663.49
+ Mop/s/thread    =                   165.87
+ Operation type  = Random numbers generated
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = (none)
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -fopenmp -fno-omit-frame-pointer
+    FLINKFLAGS   = $(FFLAGS)
+    RAND         = randi8
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+
+ Total time:        0.809 (100.00%)
+ Gaussian pairs:    0.515 ( 63.70%)
+ Random numbers:    0.105 ( 13.00%)

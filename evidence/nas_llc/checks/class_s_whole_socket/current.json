@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "captured_utc": "2026-12-04T00:57:33.912312+00:00",
+  "source_directory": "/root/CXLMemUring/profile_results/nas_llc/smoke_s",
+  "completed_records": 9,
+  "expected_records": 9,
+  "pending_workloads": [],
+  "note": "Immutable snapshot of finished records. Pending work may still be running on the source host."
+}

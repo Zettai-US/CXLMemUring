@@ -1,0 +1,2450 @@
+[
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ep.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ep.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/ep.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.099448223,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 674.81,
+    "iterations": 0,
+    "benchmark": "ep.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 7924,
+    "perf": {
+      "cycles": {
+        "count": 1734707656.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1734707656",
+          "",
+          "cycles",
+          "333426528",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 3344697719.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3344697719",
+          "",
+          "instructions",
+          "333426528",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 34997067.0,
+        "running_percent": 100.0,
+        "raw": [
+          "34997067",
+          "",
+          "cache-references",
+          "333426528",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 590159.0,
+        "running_percent": 100.0,
+        "raw": [
+          "590159",
+          "",
+          "cache-misses",
+          "333426528",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 1344.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1344",
+          "",
+          "page-faults",
+          "333426528",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ep.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ep.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/ep.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.097264377,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 689.96,
+    "iterations": 0,
+    "benchmark": "ep.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 7872,
+    "perf": {
+      "cycles": {
+        "count": 1712773624.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1712773624",
+          "",
+          "cycles",
+          "336646660",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 3344687846.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3344687846",
+          "",
+          "instructions",
+          "336646660",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 34825433.0,
+        "running_percent": 100.0,
+        "raw": [
+          "34825433",
+          "",
+          "cache-references",
+          "336646660",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 590996.0,
+        "running_percent": 100.0,
+        "raw": [
+          "590996",
+          "",
+          "cache-misses",
+          "336646660",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 1336.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1336",
+          "",
+          "page-faults",
+          "336646660",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ep.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ep.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/ep.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.098262703,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 682.95,
+    "iterations": 0,
+    "benchmark": "ep.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 8232,
+    "perf": {
+      "cycles": {
+        "count": 1715239924.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1715239924",
+          "",
+          "cycles",
+          "340760604",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 3344566646.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3344566646",
+          "",
+          "instructions",
+          "340760604",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 35178939.0,
+        "running_percent": 100.0,
+        "raw": [
+          "35178939",
+          "",
+          "cache-references",
+          "340760604",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 589247.0,
+        "running_percent": 100.0,
+        "raw": [
+          "589247",
+          "",
+          "cache-misses",
+          "340760604",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 1341.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1341",
+          "",
+          "page-faults",
+          "340760604",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/mg.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/mg.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/mg.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.07147015,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 6807.59,
+    "iterations": 4,
+    "benchmark": "mg.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 59812,
+    "perf": {
+      "cycles": {
+        "count": 867859764.0,
+        "running_percent": 100.0,
+        "raw": [
+          "867859764",
+          "",
+          "cycles",
+          "286617190",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 1302405061.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1302405061",
+          "",
+          "instructions",
+          "286617190",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 93293044.0,
+        "running_percent": 100.0,
+        "raw": [
+          "93293044",
+          "",
+          "cache-references",
+          "286617190",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 3344875.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3344875",
+          "",
+          "cache-misses",
+          "286617190",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 14498.0,
+        "running_percent": 100.0,
+        "raw": [
+          "14498",
+          "",
+          "page-faults",
+          "286617190",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/mg.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/mg.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/mg.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.080165547,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 6069.18,
+    "iterations": 4,
+    "benchmark": "mg.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 59784,
+    "perf": {
+      "cycles": {
+        "count": 861230388.0,
+        "running_percent": 100.0,
+        "raw": [
+          "861230388",
+          "",
+          "cycles",
+          "292243258",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 1292437015.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1292437015",
+          "",
+          "instructions",
+          "292243258",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 92733561.0,
+        "running_percent": 100.0,
+        "raw": [
+          "92733561",
+          "",
+          "cache-references",
+          "292243258",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 3183099.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3183099",
+          "",
+          "cache-misses",
+          "292243258",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 14501.0,
+        "running_percent": 100.0,
+        "raw": [
+          "14501",
+          "",
+          "page-faults",
+          "292243258",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/mg.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/mg.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/mg.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.072496279,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 6711.23,
+    "iterations": 4,
+    "benchmark": "mg.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 59760,
+    "perf": {
+      "cycles": {
+        "count": 823495291.0,
+        "running_percent": 100.0,
+        "raw": [
+          "823495291",
+          "",
+          "cycles",
+          "288057650",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 1289794013.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1289794013",
+          "",
+          "instructions",
+          "288057650",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 93075305.0,
+        "running_percent": 100.0,
+        "raw": [
+          "93075305",
+          "",
+          "cache-references",
+          "288057650",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 3036472.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3036472",
+          "",
+          "cache-misses",
+          "288057650",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 14499.0,
+        "running_percent": 100.0,
+        "raw": [
+          "14499",
+          "",
+          "page-faults",
+          "288057650",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/cg.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/cg.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/cg.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.225611784,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 1864.4,
+    "iterations": 15,
+    "benchmark": "cg.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 16416,
+    "perf": {
+      "cycles": {
+        "count": 923471261.0,
+        "running_percent": 100.0,
+        "raw": [
+          "923471261",
+          "",
+          "cycles",
+          "552147353",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 2264781314.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2264781314",
+          "",
+          "instructions",
+          "552147353",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 330052930.0,
+        "running_percent": 100.0,
+        "raw": [
+          "330052930",
+          "",
+          "cache-references",
+          "552147353",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 5513074.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5513074",
+          "",
+          "cache-misses",
+          "552147353",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 3746.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3746",
+          "",
+          "page-faults",
+          "552147353",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/cg.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/cg.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/cg.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.227093283,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 1852.23,
+    "iterations": 15,
+    "benchmark": "cg.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 16388,
+    "perf": {
+      "cycles": {
+        "count": 933937527.0,
+        "running_percent": 100.0,
+        "raw": [
+          "933937527",
+          "",
+          "cycles",
+          "552725000",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 2267379459.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2267379459",
+          "",
+          "instructions",
+          "552725000",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 330333964.0,
+        "running_percent": 100.0,
+        "raw": [
+          "330333964",
+          "",
+          "cache-references",
+          "552725000",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 5706535.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5706535",
+          "",
+          "cache-misses",
+          "552725000",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 3746.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3746",
+          "",
+          "page-faults",
+          "552725000",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/cg.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/cg.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/cg.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.221586209,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 1898.27,
+    "iterations": 15,
+    "benchmark": "cg.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 16856,
+    "perf": {
+      "cycles": {
+        "count": 918284589.0,
+        "running_percent": 100.0,
+        "raw": [
+          "918284589",
+          "",
+          "cycles",
+          "544333517",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 2268420973.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2268420973",
+          "",
+          "instructions",
+          "544333517",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 329681125.0,
+        "running_percent": 100.0,
+        "raw": [
+          "329681125",
+          "",
+          "cache-references",
+          "544333517",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 5648935.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5648935",
+          "",
+          "cache-misses",
+          "544333517",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 3747.0,
+        "running_percent": 100.0,
+        "raw": [
+          "3747",
+          "",
+          "page-faults",
+          "544333517",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/is.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/is.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/is.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.007626694,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 1374.88,
+    "iterations": 10,
+    "benchmark": "is.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 9764,
+    "perf": {
+      "cycles": {
+        "count": 498915285.0,
+        "running_percent": 100.0,
+        "raw": [
+          "498915285",
+          "",
+          "cycles",
+          "111933778",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 529095798.0,
+        "running_percent": 100.0,
+        "raw": [
+          "529095798",
+          "",
+          "instructions",
+          "111933778",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 17339291.0,
+        "running_percent": 100.0,
+        "raw": [
+          "17339291",
+          "",
+          "cache-references",
+          "111933778",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 834577.0,
+        "running_percent": 100.0,
+        "raw": [
+          "834577",
+          "",
+          "cache-misses",
+          "111933778",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 2515.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2515",
+          "",
+          "page-faults",
+          "111933778",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/is.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/is.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/is.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.007550318,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 1388.78,
+    "iterations": 10,
+    "benchmark": "is.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 9696,
+    "perf": {
+      "cycles": {
+        "count": 505174536.0,
+        "running_percent": 100.0,
+        "raw": [
+          "505174536",
+          "",
+          "cycles",
+          "112377891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 528557891.0,
+        "running_percent": 100.0,
+        "raw": [
+          "528557891",
+          "",
+          "instructions",
+          "112377891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 17341503.0,
+        "running_percent": 100.0,
+        "raw": [
+          "17341503",
+          "",
+          "cache-references",
+          "112377891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 845702.0,
+        "running_percent": 100.0,
+        "raw": [
+          "845702",
+          "",
+          "cache-misses",
+          "112377891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 2512.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2512",
+          "",
+          "page-faults",
+          "112377891",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/is.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/is.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/is.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.008151671,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 1286.33,
+    "iterations": 10,
+    "benchmark": "is.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 9712,
+    "perf": {
+      "cycles": {
+        "count": 496652079.0,
+        "running_percent": 100.0,
+        "raw": [
+          "496652079",
+          "",
+          "cycles",
+          "112547891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 528187108.0,
+        "running_percent": 100.0,
+        "raw": [
+          "528187108",
+          "",
+          "instructions",
+          "112547891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 17733679.0,
+        "running_percent": 100.0,
+        "raw": [
+          "17733679",
+          "",
+          "cache-references",
+          "112547891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 840586.0,
+        "running_percent": 100.0,
+        "raw": [
+          "840586",
+          "",
+          "cache-misses",
+          "112547891",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 2517.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2517",
+          "",
+          "page-faults",
+          "112547891",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ft.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ft.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/ft.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.023659254,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 15751.67,
+    "iterations": 6,
+    "benchmark": "ft.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 24892,
+    "perf": {
+      "cycles": {
+        "count": 374830674.0,
+        "running_percent": 100.0,
+        "raw": [
+          "374830674",
+          "",
+          "cycles",
+          "91658881",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 1346117752.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1346117752",
+          "",
+          "instructions",
+          "91658881",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 89339504.0,
+        "running_percent": 100.0,
+        "raw": [
+          "89339504",
+          "",
+          "cache-references",
+          "91658881",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 1701375.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1701375",
+          "",
+          "cache-misses",
+          "91658881",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 5623.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5623",
+          "",
+          "page-faults",
+          "91658881",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ft.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ft.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/ft.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.024296412,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 15338.59,
+    "iterations": 6,
+    "benchmark": "ft.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 24804,
+    "perf": {
+      "cycles": {
+        "count": 394055246.0,
+        "running_percent": 100.0,
+        "raw": [
+          "394055246",
+          "",
+          "cycles",
+          "97118630",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 1345734399.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1345734399",
+          "",
+          "instructions",
+          "97118630",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 90017469.0,
+        "running_percent": 100.0,
+        "raw": [
+          "90017469",
+          "",
+          "cache-references",
+          "97118630",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 1599229.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1599229",
+          "",
+          "cache-misses",
+          "97118630",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 5627.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5627",
+          "",
+          "page-faults",
+          "97118630",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ft.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/ft.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/ft.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.023381893,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 15938.52,
+    "iterations": 6,
+    "benchmark": "ft.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 24320,
+    "perf": {
+      "cycles": {
+        "count": 394350968.0,
+        "running_percent": 100.0,
+        "raw": [
+          "394350968",
+          "",
+          "cycles",
+          "94535992",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 1346965269.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1346965269",
+          "",
+          "instructions",
+          "94535992",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 89966483.0,
+        "running_percent": 100.0,
+        "raw": [
+          "89966483",
+          "",
+          "cache-references",
+          "94535992",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 1572802.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1572802",
+          "",
+          "cache-misses",
+          "94535992",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 5624.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5624",
+          "",
+          "page-faults",
+          "94535992",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/bt.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/bt.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/bt.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.478920894,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 16116.99,
+    "iterations": 200,
+    "benchmark": "bt.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 5644,
+    "perf": {
+      "cycles": {
+        "count": 5351217166.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5351217166",
+          "",
+          "cycles",
+          "1411348513",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 16892350083.0,
+        "running_percent": 100.0,
+        "raw": [
+          "16892350083",
+          "",
+          "instructions",
+          "1411348513",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 251726711.0,
+        "running_percent": 100.0,
+        "raw": [
+          "251726711",
+          "",
+          "cache-references",
+          "1411348513",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 6298538.0,
+        "running_percent": 100.0,
+        "raw": [
+          "6298538",
+          "",
+          "cache-misses",
+          "1411348513",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 961.0,
+        "running_percent": 100.0,
+        "raw": [
+          "961",
+          "",
+          "page-faults",
+          "1411348513",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/bt.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/bt.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/bt.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.457731691,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 16863.07,
+    "iterations": 200,
+    "benchmark": "bt.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 5600,
+    "perf": {
+      "cycles": {
+        "count": 5078899197.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5078899197",
+          "",
+          "cycles",
+          "1362415320",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 16891178463.0,
+        "running_percent": 100.0,
+        "raw": [
+          "16891178463",
+          "",
+          "instructions",
+          "1362415320",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 248682310.0,
+        "running_percent": 100.0,
+        "raw": [
+          "248682310",
+          "",
+          "cache-references",
+          "1362415320",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 6284754.0,
+        "running_percent": 100.0,
+        "raw": [
+          "6284754",
+          "",
+          "cache-misses",
+          "1362415320",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 959.0,
+        "running_percent": 100.0,
+        "raw": [
+          "959",
+          "",
+          "page-faults",
+          "1362415320",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/bt.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/bt.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/bt.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.477668962,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 16159.23,
+    "iterations": 200,
+    "benchmark": "bt.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 5604,
+    "perf": {
+      "cycles": {
+        "count": 5284171529.0,
+        "running_percent": 100.0,
+        "raw": [
+          "5284171529",
+          "",
+          "cycles",
+          "1397445306",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 16894502345.0,
+        "running_percent": 100.0,
+        "raw": [
+          "16894502345",
+          "",
+          "instructions",
+          "1397445306",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 237318704.0,
+        "running_percent": 100.0,
+        "raw": [
+          "237318704",
+          "",
+          "cache-references",
+          "1397445306",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 6458916.0,
+        "running_percent": 100.0,
+        "raw": [
+          "6458916",
+          "",
+          "cache-misses",
+          "1397445306",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 961.0,
+        "running_percent": 100.0,
+        "raw": [
+          "961",
+          "",
+          "page-faults",
+          "1397445306",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/sp.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/sp.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/sp.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 1.26016425,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 11248.02,
+    "iterations": 400,
+    "benchmark": "sp.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 11388,
+    "perf": {
+      "cycles": {
+        "count": 10111220698.0,
+        "running_percent": 100.0,
+        "raw": [
+          "10111220698",
+          "",
+          "cycles",
+          "3279617788",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 28868402209.0,
+        "running_percent": 100.0,
+        "raw": [
+          "28868402209",
+          "",
+          "instructions",
+          "3279617788",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 1155661543.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1155661543",
+          "",
+          "cache-references",
+          "3279617788",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 45365210.0,
+        "running_percent": 100.0,
+        "raw": [
+          "45365210",
+          "",
+          "cache-misses",
+          "3279617788",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 2449.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2449",
+          "",
+          "page-faults",
+          "3279617788",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/sp.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/sp.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/sp.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 1.28117351,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 11063.57,
+    "iterations": 400,
+    "benchmark": "sp.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 11764,
+    "perf": {
+      "cycles": {
+        "count": 10237435151.0,
+        "running_percent": 100.0,
+        "raw": [
+          "10237435151",
+          "",
+          "cycles",
+          "3322642057",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 28869870606.0,
+        "running_percent": 100.0,
+        "raw": [
+          "28869870606",
+          "",
+          "instructions",
+          "3322642057",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 1172315367.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1172315367",
+          "",
+          "cache-references",
+          "3322642057",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 45986638.0,
+        "running_percent": 100.0,
+        "raw": [
+          "45986638",
+          "",
+          "cache-misses",
+          "3322642057",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 2445.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2445",
+          "",
+          "page-faults",
+          "3322642057",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/sp.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/sp.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/sp.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 1.272750696,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 11136.78,
+    "iterations": 400,
+    "benchmark": "sp.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 11332,
+    "perf": {
+      "cycles": {
+        "count": 10269078033.0,
+        "running_percent": 100.0,
+        "raw": [
+          "10269078033",
+          "",
+          "cycles",
+          "3313284214",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 28858543462.0,
+        "running_percent": 100.0,
+        "raw": [
+          "28858543462",
+          "",
+          "instructions",
+          "3313284214",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 1177445134.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1177445134",
+          "",
+          "cache-references",
+          "3313284214",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 46211287.0,
+        "running_percent": 100.0,
+        "raw": [
+          "46211287",
+          "",
+          "cache-misses",
+          "3313284214",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 2446.0,
+        "running_percent": 100.0,
+        "raw": [
+          "2446",
+          "",
+          "page-faults",
+          "3313284214",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/lu.W/trial1.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/lu.W/trial1.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/lu.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.893320331,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 20217.93,
+    "iterations": 300,
+    "benchmark": "lu.W",
+    "trial": 1,
+    "memory_node": 0,
+    "max_rss_kib": 7892,
+    "perf": {
+      "cycles": {
+        "count": 11771107385.0,
+        "running_percent": 100.0,
+        "raw": [
+          "11771107385",
+          "",
+          "cycles",
+          "2879709973",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 29695565473.0,
+        "running_percent": 100.0,
+        "raw": [
+          "29695565473",
+          "",
+          "instructions",
+          "2879709973",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 851253689.0,
+        "running_percent": 100.0,
+        "raw": [
+          "851253689",
+          "",
+          "cache-references",
+          "2879709973",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 38176756.0,
+        "running_percent": 100.0,
+        "raw": [
+          "38176756",
+          "",
+          "cache-misses",
+          "2879709973",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 1544.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1544",
+          "",
+          "page-faults",
+          "2879709973",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/lu.W/trial2.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/lu.W/trial2.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/lu.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.88412191,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 20428.28,
+    "iterations": 300,
+    "benchmark": "lu.W",
+    "trial": 2,
+    "memory_node": 0,
+    "max_rss_kib": 8336,
+    "perf": {
+      "cycles": {
+        "count": 11661437799.0,
+        "running_percent": 100.0,
+        "raw": [
+          "11661437799",
+          "",
+          "cycles",
+          "2845817578",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 29807441247.0,
+        "running_percent": 100.0,
+        "raw": [
+          "29807441247",
+          "",
+          "instructions",
+          "2845817578",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 848445211.0,
+        "running_percent": 100.0,
+        "raw": [
+          "848445211",
+          "",
+          "cache-references",
+          "2845817578",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 37416825.0,
+        "running_percent": 100.0,
+        "raw": [
+          "37416825",
+          "",
+          "cache-misses",
+          "2845817578",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 1550.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1550",
+          "",
+          "page-faults",
+          "2845817578",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  },
+  {
+    "returncode": 0,
+    "timed_out": false,
+    "command": [
+      "perf",
+      "stat",
+      "-x",
+      ";",
+      "-e",
+      "cycles,instructions,cache-references,cache-misses,page-faults",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/lu.W/trial3.perf.csv",
+      "--",
+      "/usr/bin/time",
+      "-f",
+      "%M",
+      "-o",
+      "/root/CXLMemUring/evidence/nas_cpu/local_w/lu.W/trial3.rss.txt",
+      "numactl",
+      "--physcpubind=0-3",
+      "--membind=0",
+      "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/lu.W.x"
+    ],
+    "placement_snapshot": null,
+    "verified": true,
+    "npb_kernel_seconds": 0.896009345,
+    "class_reported": "W",
+    "threads_reported": 4,
+    "mops": 20157.26,
+    "iterations": 300,
+    "benchmark": "lu.W",
+    "trial": 3,
+    "memory_node": 0,
+    "max_rss_kib": 8284,
+    "perf": {
+      "cycles": {
+        "count": 11658189314.0,
+        "running_percent": 100.0,
+        "raw": [
+          "11658189314",
+          "",
+          "cycles",
+          "2860058259",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "instructions": {
+        "count": 29303073408.0,
+        "running_percent": 100.0,
+        "raw": [
+          "29303073408",
+          "",
+          "instructions",
+          "2860058259",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-references": {
+        "count": 856642447.0,
+        "running_percent": 100.0,
+        "raw": [
+          "856642447",
+          "",
+          "cache-references",
+          "2860058259",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "cache-misses": {
+        "count": 37225896.0,
+        "running_percent": 100.0,
+        "raw": [
+          "37225896",
+          "",
+          "cache-misses",
+          "2860058259",
+          "100.00",
+          "",
+          ""
+        ]
+      },
+      "page-faults": {
+        "count": 1545.0,
+        "running_percent": 100.0,
+        "raw": [
+          "1545",
+          "",
+          "page-faults",
+          "2860058259",
+          "100.00",
+          "",
+          ""
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,153 @@
+dataset,benchmark,phase,seconds,percent,scope
+local_w,bt.W,total,0.322,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,rhsx,0.007,2.15,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,rhsy,0.006,1.71,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,rhsz,0.006,1.77,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,rhs,0.034,10.49,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,-->  sub-rhs,0.018,5.63,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,--> rest-rhs,0.016,4.87,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,xsolve,0.092,28.64,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,ysolve,0.093,28.97,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,zsolve,0.097,30.24,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,redist1,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,solsubs,0.121,37.6,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,--> rest-sol,0.162,50.24,separate timer-enabled placement probe; nested phases overlap
+local_w,bt.W,add,0.005,1.7,separate timer-enabled placement probe; nested phases overlap
+local_w,cg.W,benchmk,0.038,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,cg.W,conjgd,0.038,99.46,separate timer-enabled placement probe; nested phases overlap
+local_w,cg.W,-->     rest,0.0,0.54,separate timer-enabled placement probe; nested phases overlap
+local_w,ep.W,Total time,0.1,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,ep.W,Gaussian pairs,0.066,66.17,separate timer-enabled placement probe; nested phases overlap
+local_w,ep.W,Random numbers,0.014,13.68,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  1(          total ),0.0179,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  2(          setup ),0.0006,3.13,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  3(            fft ),0.0163,91.46,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  4(         evolve ),0.0008,4.63,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  5(       checksum ),0.0001,0.67,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  6(           fftx ),0.0058,32.27,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  7(           ffty ),0.0059,33.0,separate timer-enabled placement probe; nested phases overlap
+local_w,ft.W,timer  8(           fftz ),0.0047,26.18,separate timer-enabled placement probe; nested phases overlap
+local_w,is.W,Initialization,0.019,74.68,separate timer-enabled placement probe; nested phases overlap
+local_w,is.W,Benchmarking,0.005,21.22,separate timer-enabled placement probe; nested phases overlap
+local_w,is.W,Sorting,0.0,1.25,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,total,0.622,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,rhsx,0.035,5.61,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,rhsy,0.036,5.79,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,rhsz,0.029,4.63,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,rhs,0.127,20.37,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,-->  sub-rhs,0.1,16.03,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,--> rest-rhs,0.027,4.34,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,blts,0.225,36.16,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,buts,0.252,40.5,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,add,0.011,1.85,separate timer-enabled placement probe; nested phases overlap
+local_w,lu.W,l2norm,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,benchmk,0.027,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,mg3P,0.019,69.43,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,psinv,0.005,17.99,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,resid,0.014,52.14,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,--> mg-resid,0.007,25.18,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,rprj3,0.002,9.27,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,interp,0.002,8.76,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,norm2,0.001,3.38,separate timer-enabled placement probe; nested phases overlap
+local_w,mg.W,comm3,0.002,6.18,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,total,0.6,100.0,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,rhsx,0.05,8.36,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,rhsy,0.041,6.8,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,rhsz,0.042,6.99,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,rhs,0.233,38.9,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,-->  sub-rhs,0.133,22.15,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,--> rest-rhs,0.1,16.75,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,xsolve,0.095,15.77,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,ysolve,0.097,16.25,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,zsolve,0.103,17.13,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,--> sub-zsol,0.103,17.13,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,redist1,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,redist2,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,-->   redist,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,txinvr,0.019,3.11,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,pinvr,0.011,1.85,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,ninvr,0.009,1.48,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,tzetar,0.018,3.07,separate timer-enabled placement probe; nested phases overlap
+local_w,sp.W,add,0.015,2.51,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,total,0.318,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,rhsx,0.007,2.12,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,rhsy,0.005,1.67,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,rhsz,0.006,1.74,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,rhs,0.033,10.33,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,-->  sub-rhs,0.018,5.54,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,--> rest-rhs,0.015,4.79,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,xsolve,0.091,28.71,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,ysolve,0.092,29.07,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,zsolve,0.096,30.21,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,redist1,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,solsubs,0.118,37.02,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,--> rest-sol,0.162,50.98,separate timer-enabled placement probe; nested phases overlap
+plain_w,bt.W,add,0.005,1.71,separate timer-enabled placement probe; nested phases overlap
+plain_w,cg.W,benchmk,0.037,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,cg.W,conjgd,0.037,99.51,separate timer-enabled placement probe; nested phases overlap
+plain_w,cg.W,-->     rest,0.0,0.49,separate timer-enabled placement probe; nested phases overlap
+plain_w,ep.W,Total time,0.098,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,ep.W,Gaussian pairs,0.069,70.85,separate timer-enabled placement probe; nested phases overlap
+plain_w,ep.W,Random numbers,0.014,13.85,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  1(          total ),0.0182,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  2(          setup ),0.0006,3.06,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  3(            fft ),0.0167,91.65,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  4(         evolve ),0.0008,4.6,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  5(       checksum ),0.0001,0.59,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  6(           fftx ),0.0059,32.23,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  7(           ffty ),0.0062,34.15,separate timer-enabled placement probe; nested phases overlap
+plain_w,ft.W,timer  8(           fftz ),0.0046,25.26,separate timer-enabled placement probe; nested phases overlap
+plain_w,is.W,Initialization,0.02,74.99,separate timer-enabled placement probe; nested phases overlap
+plain_w,is.W,Benchmarking,0.006,21.27,separate timer-enabled placement probe; nested phases overlap
+plain_w,is.W,Sorting,0.0,1.13,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,total,0.611,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,rhsx,0.035,5.7,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,rhsy,0.036,5.87,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,rhsz,0.029,4.71,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,rhs,0.126,20.55,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,-->  sub-rhs,0.1,16.28,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,--> rest-rhs,0.026,4.27,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,blts,0.223,36.53,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,buts,0.248,40.59,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,add,0.011,1.83,separate timer-enabled placement probe; nested phases overlap
+plain_w,lu.W,l2norm,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,benchmk,0.026,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,mg3P,0.018,69.5,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,psinv,0.005,17.35,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,resid,0.014,52.31,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,--> mg-resid,0.007,26.23,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,rprj3,0.002,8.95,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,interp,0.002,9.02,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,norm2,0.001,4.21,separate timer-enabled placement probe; nested phases overlap
+plain_w,mg.W,comm3,0.002,5.98,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,total,0.595,100.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,rhsx,0.051,8.6,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,rhsy,0.042,7.02,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,rhsz,0.043,7.2,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,rhs,0.23,38.71,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,-->  sub-rhs,0.136,22.82,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,--> rest-rhs,0.094,15.89,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,xsolve,0.094,15.8,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,ysolve,0.097,16.32,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,zsolve,0.102,17.13,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,--> sub-zsol,0.102,17.13,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,redist1,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,redist2,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,-->   redist,0.0,0.0,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,txinvr,0.018,3.1,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,pinvr,0.011,1.86,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,ninvr,0.009,1.52,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,tzetar,0.019,3.12,separate timer-enabled placement probe; nested phases overlap
+plain_w,sp.W,add,0.015,2.5,separate timer-enabled placement probe; nested phases overlap
+scaling,ep.A,Total time,0.809,100.0,separate timer-enabled placement probe; nested phases overlap
+scaling,ep.A,Gaussian pairs,0.515,63.7,separate timer-enabled placement probe; nested phases overlap
+scaling,ep.A,Random numbers,0.105,13.0,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,benchmk,0.002,100.0,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,mg3P,0.001,87.51,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,psinv,0.0,14.03,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,resid,0.0,18.52,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,--> mg-resid,0.0,7.8,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,rprj3,0.0,9.14,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,interp,0.0,8.41,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,norm2,0.0,1.52,separate timer-enabled placement probe; nested phases overlap
+scaling,mg.S,comm3,0.001,40.28,separate timer-enabled placement probe; nested phases overlap

@@ -1,0 +1,17 @@
+{
+  "returncode": 0,
+  "timed_out": false,
+  "command": [
+    "numactl",
+    "--physcpubind=0-3",
+    "--membind=0",
+    "/root/CXLMemUring/build/nas-evidence/NPB3.4.2/NPB3.4-OMP/bin/mg.S.x"
+  ],
+  "placement_snapshot": null,
+  "verified": true,
+  "npb_kernel_seconds": 0.001690307,
+  "class_reported": "S",
+  "threads_reported": 4,
+  "mops": 4497.51,
+  "iterations": 4
+}

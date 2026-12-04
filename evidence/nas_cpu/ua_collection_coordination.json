@@ -1,0 +1,5 @@
+{
+  "runner_pid": 1366840,
+  "purpose": "Collect UA.W without overlapping a large D/E benchmark; suspend launcher only between child processes",
+  "started_utc": "2026-12-04T00:55:33Z"
+}

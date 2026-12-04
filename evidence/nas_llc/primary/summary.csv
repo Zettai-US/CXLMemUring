@@ -1,0 +1,3 @@
+benchmark,trial,status,verified,llc_miss_percent,accesses,misses,seconds,max_rss_gib,max_swap_kib,background_access_percent,background_miss_percent,minimum_cxl_anonymous_percent,publication_candidate
+is.D,1,verified,True,67.64683981510302,16567305065,11207258319,32.722008869,32.99753189086914,0,2.43154442217584,0.5625098385442812,100.0,False
+mg.D,1,verified,True,93.95734731112096,131765021191,123802918595,359.724776557,26.45858383178711,0,2.9880117972634435,0.8791355719104015,100.0,False

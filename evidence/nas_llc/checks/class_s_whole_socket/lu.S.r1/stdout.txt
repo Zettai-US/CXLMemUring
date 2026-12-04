@@ -1,0 +1,62 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - LU Benchmark
+
+ Size:   12x  12x  12
+ Iterations:                     50
+ Number of available threads:    24
+
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   50
+
+ Verification being performed for class S
+ Accuracy setting for epsilon =  0.1000000000000E-07
+ Comparison of RMS-norms of residual
+           1   0.1619634321098E-01 0.1619634321098E-01 0.4905448974796E-13
+           2   0.2197674516484E-02 0.2197674516482E-02 0.9353738707054E-12
+           3   0.1517992765340E-02 0.1517992765340E-02 0.6285259940442E-14
+           4   0.1502958443601E-02 0.1502958443599E-02 0.7964020585675E-12
+           5   0.3426407315590E-01 0.3426407315590E-01 0.5670342472870E-14
+ Comparison of RMS-norms of solution error
+           1   0.6422331995794E-03 0.6422331995796E-03 0.2822628966522E-12
+           2   0.8414434204736E-04 0.8414434204735E-04 0.1158041858564E-12
+           3   0.5858826961645E-04 0.5858826961649E-04 0.6469967231266E-12
+           4   0.5847422259517E-04 0.5847422259516E-04 0.1427698626442E-12
+           5   0.1310334791411E-02 0.1310334791411E-02 0.7297877782077E-13
+ Comparison of surface integral
+               0.7841892886594E+01 0.7841892886594E+01 0.0000000000000E+00
+ Verification Successful
+
+
+ LU Benchmark Completed.
+ Class           =                        S
+ Size            =             12x  12x  12
+ Iterations      =                       50
+ Time in seconds =                     0.01
+ Total threads   =                       24
+ Avail threads   =                       24
+ Mop/s total     =                  8785.27
+ Mop/s/thread    =                   366.05
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = /root/CXLMemUring/build/nas-llc/nas_llc_hook.o
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -march=native -fopenmp
+    FLINKFLAGS   = $(FFLAGS) -Wl,--wrap=timer_start_,--wrap=ti...
+    RAND         = (none)
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+

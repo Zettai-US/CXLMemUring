@@ -1,0 +1,37 @@
+[
+  {
+    "benchmark": "mg.D",
+    "trial": 1,
+    "exit_code": 0,
+    "failure_reason": null,
+    "command": [
+      "/usr/bin/time",
+      "-f",
+      "max_rss_kib=%M\nelapsed_seconds=%e\nexit_status=%x",
+      "-o",
+      "/root/CXLMemUring/profile_results/nas_llc/full_20261204T002311Z/mg.D.r1/time.txt",
+      "numactl",
+      "--physcpubind=0-23",
+      "--membind=1",
+      "/root/CXLMemUring/build/nas-llc/NPB3.4.2/NPB3.4-OMP/bin/mg.D.x"
+    ],
+    "elapsed_seconds": 381.72842403101095,
+    "verified": true,
+    "reported_class": "D",
+    "reported_threads": "24",
+    "configuration_matches": true,
+    "npb_seconds": "359.44",
+    "max_swap_kib": 0,
+    "max_rss_gib": 26.458629608154297,
+    "minimum_cxl_anonymous_percent": 100.0,
+    "accesses": 138445230871,
+    "misses": 126126546818,
+    "seconds": 359.436548429,
+    "llc_miss_percent": 91.10212466294469,
+    "valid_counters": true,
+    "background_access_percent": 21.29614058982849,
+    "background_miss_percent": 3.1823583031669345,
+    "status": "verified",
+    "publication_candidate": false
+  }
+]

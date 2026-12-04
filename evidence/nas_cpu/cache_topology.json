@@ -1,0 +1,30 @@
+{
+  "0": {
+    "level": "3",
+    "type": "Unified",
+    "size": "32768K",
+    "shared_cpu_list": "0-5,24-29",
+    "id": "0"
+  },
+  "1": {
+    "level": "3",
+    "type": "Unified",
+    "size": "32768K",
+    "shared_cpu_list": "0-5,24-29",
+    "id": "0"
+  },
+  "2": {
+    "level": "3",
+    "type": "Unified",
+    "size": "32768K",
+    "shared_cpu_list": "0-5,24-29",
+    "id": "0"
+  },
+  "3": {
+    "level": "3",
+    "type": "Unified",
+    "size": "32768K",
+    "shared_cpu_list": "0-5,24-29",
+    "id": "0"
+  }
+}

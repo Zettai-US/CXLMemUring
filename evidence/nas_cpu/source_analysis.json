@@ -1,0 +1,294 @@
+{
+  "EP": {
+    "per_thread_x_bytes": 1048576,
+    "per_thread_histogram_bytes": 80,
+    "W": {
+      "pairs": 33554432,
+      "x_reads": 67108864,
+      "x_writes": 67108864
+    },
+    "A": {
+      "pairs": 268435456,
+      "x_reads": 536870912,
+      "x_writes": 536870912
+    },
+    "scope": "source-level main batch loop only; excludes warmup, histogram accesses, spills and scalar RNG state",
+    "address_pattern": "sequential x accesses; one data-dependent edge from x to the 10-bin qq histogram, not a long pointer chain"
+  },
+  "MG": {
+    "S": {
+      "interior_side": 32,
+      "iterations": 4,
+      "principal_array_bytes": 1058112,
+      "counted_resid_psinv_source_array_reads": 7356928,
+      "counted_resid_psinv_source_array_writes": 1454240,
+      "calls": [
+        {
+          "interior_side": 2,
+          "resid_calls": 0,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 184,
+          "psinv_array_reads_per_call": 192,
+          "array_writes_per_call": 40
+        },
+        {
+          "interior_side": 4,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 1216,
+          "psinv_array_reads_per_call": 1280,
+          "array_writes_per_call": 256
+        },
+        {
+          "interior_side": 8,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 8704,
+          "psinv_array_reads_per_call": 9216,
+          "array_writes_per_call": 1792
+        },
+        {
+          "interior_side": 16,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 65536,
+          "psinv_array_reads_per_call": 69632,
+          "array_writes_per_call": 13312
+        },
+        {
+          "interior_side": 32,
+          "resid_calls": 9,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 507904,
+          "psinv_array_reads_per_call": 540672,
+          "array_writes_per_call": 102400
+        }
+      ],
+      "interpretation": "analytical reference counts including scratch arrays; subset of program; not PMU or CXL accesses"
+    },
+    "W": {
+      "interior_side": 128,
+      "iterations": 4,
+      "principal_array_bytes": 58071616,
+      "counted_resid_psinv_source_array_reads": 458588672,
+      "counted_resid_psinv_source_array_writes": 90005664,
+      "calls": [
+        {
+          "interior_side": 2,
+          "resid_calls": 0,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 184,
+          "psinv_array_reads_per_call": 192,
+          "array_writes_per_call": 40
+        },
+        {
+          "interior_side": 4,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 1216,
+          "psinv_array_reads_per_call": 1280,
+          "array_writes_per_call": 256
+        },
+        {
+          "interior_side": 8,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 8704,
+          "psinv_array_reads_per_call": 9216,
+          "array_writes_per_call": 1792
+        },
+        {
+          "interior_side": 16,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 65536,
+          "psinv_array_reads_per_call": 69632,
+          "array_writes_per_call": 13312
+        },
+        {
+          "interior_side": 32,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 507904,
+          "psinv_array_reads_per_call": 540672,
+          "array_writes_per_call": 102400
+        },
+        {
+          "interior_side": 64,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 3997696,
+          "psinv_array_reads_per_call": 4259840,
+          "array_writes_per_call": 802816
+        },
+        {
+          "interior_side": 128,
+          "resid_calls": 9,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 31719424,
+          "psinv_array_reads_per_call": 33816576,
+          "array_writes_per_call": 6356992
+        }
+      ],
+      "interpretation": "analytical reference counts including scratch arrays; subset of program; not PMU or CXL accesses"
+    },
+    "A": {
+      "interior_side": 256,
+      "iterations": 4,
+      "principal_array_bytes": 452659904,
+      "counted_resid_psinv_source_array_reads": 3652289024,
+      "counted_resid_psinv_source_array_writes": 715940000,
+      "calls": [
+        {
+          "interior_side": 2,
+          "resid_calls": 0,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 184,
+          "psinv_array_reads_per_call": 192,
+          "array_writes_per_call": 40
+        },
+        {
+          "interior_side": 4,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 1216,
+          "psinv_array_reads_per_call": 1280,
+          "array_writes_per_call": 256
+        },
+        {
+          "interior_side": 8,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 8704,
+          "psinv_array_reads_per_call": 9216,
+          "array_writes_per_call": 1792
+        },
+        {
+          "interior_side": 16,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 65536,
+          "psinv_array_reads_per_call": 69632,
+          "array_writes_per_call": 13312
+        },
+        {
+          "interior_side": 32,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 507904,
+          "psinv_array_reads_per_call": 540672,
+          "array_writes_per_call": 102400
+        },
+        {
+          "interior_side": 64,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 3997696,
+          "psinv_array_reads_per_call": 4259840,
+          "array_writes_per_call": 802816
+        },
+        {
+          "interior_side": 128,
+          "resid_calls": 4,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 31719424,
+          "psinv_array_reads_per_call": 33816576,
+          "array_writes_per_call": 6356992
+        },
+        {
+          "interior_side": 256,
+          "resid_calls": 9,
+          "psinv_calls": 4,
+          "resid_array_reads_per_call": 252706816,
+          "psinv_array_reads_per_call": 269484032,
+          "array_writes_per_call": 50593792
+        }
+      ],
+      "interpretation": "analytical reference counts including scratch arrays; subset of program; not PMU or CXL accesses"
+    },
+    "B": {
+      "interior_side": 256,
+      "iterations": 20,
+      "principal_array_bytes": 452659904,
+      "counted_resid_psinv_source_array_reads": 17250617856,
+      "counted_resid_psinv_source_array_writes": 3377324832,
+      "calls": [
+        {
+          "interior_side": 2,
+          "resid_calls": 0,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 184,
+          "psinv_array_reads_per_call": 192,
+          "array_writes_per_call": 40
+        },
+        {
+          "interior_side": 4,
+          "resid_calls": 20,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 1216,
+          "psinv_array_reads_per_call": 1280,
+          "array_writes_per_call": 256
+        },
+        {
+          "interior_side": 8,
+          "resid_calls": 20,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 8704,
+          "psinv_array_reads_per_call": 9216,
+          "array_writes_per_call": 1792
+        },
+        {
+          "interior_side": 16,
+          "resid_calls": 20,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 65536,
+          "psinv_array_reads_per_call": 69632,
+          "array_writes_per_call": 13312
+        },
+        {
+          "interior_side": 32,
+          "resid_calls": 20,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 507904,
+          "psinv_array_reads_per_call": 540672,
+          "array_writes_per_call": 102400
+        },
+        {
+          "interior_side": 64,
+          "resid_calls": 20,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 3997696,
+          "psinv_array_reads_per_call": 4259840,
+          "array_writes_per_call": 802816
+        },
+        {
+          "interior_side": 128,
+          "resid_calls": 20,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 31719424,
+          "psinv_array_reads_per_call": 33816576,
+          "array_writes_per_call": 6356992
+        },
+        {
+          "interior_side": 256,
+          "resid_calls": 41,
+          "psinv_calls": 20,
+          "resid_array_reads_per_call": 252706816,
+          "psinv_array_reads_per_call": 269484032,
+          "array_writes_per_call": 50593792
+        }
+      ],
+      "interpretation": "analytical reference counts including scratch arrays; subset of program; not PMU or CXL accesses"
+    }
+  },
+  "sources": [
+    "NPB3.4.2/NPB3.4-OMP/EP/ep_data.f90:26",
+    "NPB3.4.2/NPB3.4-OMP/EP/ep.f90:179",
+    "NPB3.4.2/NPB3.4-OMP/MG/mg_data.f90:31",
+    "NPB3.4.2/NPB3.4-OMP/MG/mg.f90:238",
+    "NPB3.4.2/NPB3.4-OMP/MG/mg.f90:437",
+    "NPB3.4.2/NPB3.4-OMP/MG/mg.f90:536",
+    "NPB3.4.2/NPB3.4-OMP/MG/mg.f90:606"
+  ],
+  "source_archive_sha256": "fbbe35b594606a29d6f6fdc64112bc988bcee65c69be4a1b012f84deed679aec"
+}

@@ -57,3 +57,9 @@ build
 *md
 tpcc_data
 dbfarm
+
+!docs/nas_rebuttal.md
+
+!docs/nas_llc_profiling.md
+
+!evidence/nas_llc/README.md
