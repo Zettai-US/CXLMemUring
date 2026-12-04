@@ -1,13 +1,8 @@
 {
-  "source": "/tmp/nas-llc-refresh-h3n_ezpf/primary",
-  "runs_sha256": "32596584fe7b87f3f234eb22fee55a2c0e0fdcb85205553bec9d923e3d256fca",
-  "completed_workloads": 5,
+  "source": "/tmp/nas-llc-complete-20261204",
+  "runs_sha256": "e75a664377014db93dbec45865df33a555d30de22514fa765fc59117b3d454d5",
+  "completed_workloads": 9,
   "expected_workloads": 9,
   "aggregation": "sum(misses)/sum(accesses); not mean of per-CCX percentages",
-  "pending": [
-    "ep.E",
-    "lu.D",
-    "sp.D",
-    "ua.D"
-  ]
+  "pending": []
 }

@@ -1,0 +1,74 @@
+
+
+ NAS Parallel Benchmarks (NPB3.4-OMP) - LU Benchmark
+
+ Size:  408x 408x 408
+ Iterations:                    300
+ Number of available threads:    24
+
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Time step  220
+ Time step  240
+ Time step  260
+ Time step  280
+ Time step  300
+
+ Verification being performed for class D
+ Accuracy setting for epsilon =  0.1000000000000E-07
+ Comparison of RMS-norms of residual
+           1   0.4868417937025E+05 0.4868417937025E+05 0.1120891484919E-13
+           2   0.4696371050071E+04 0.4696371050071E+04 0.9682951922625E-13
+           3   0.1218114549776E+05 0.1218114549776E+05 0.3032857196625E-12
+           4   0.1033801493461E+05 0.1033801493461E+05 0.1836933830444E-12
+           5   0.7142398413817E+05 0.7142398413817E+05 0.4156293915002E-13
+ Comparison of RMS-norms of solution error
+           1   0.3752393004482E+03 0.3752393004482E+03 0.5180813743970E-13
+           2   0.3084128893659E+02 0.3084128893659E+02 0.1548199621010E-12
+           3   0.9434276905469E+02 0.9434276905469E+02 0.3720561893429E-13
+           4   0.8230686681928E+02 0.8230686681928E+02 0.3625796492466E-13
+           5   0.7002620636210E+03 0.7002620636210E+03 0.2175476446050E-13
+ Comparison of surface integral
+               0.8334101392503E+02 0.8334101392503E+02 0.3018107371304E-13
+ Verification Successful
+
+
+ LU Benchmark Completed.
+ Class           =                        D
+ Size            =            408x 408x 408
+ Iterations      =                      300
+ Time in seconds =                   807.61
+ Total threads   =                       24
+ Avail threads   =                       24
+ Mop/s total     =                 49402.44
+ Mop/s/thread    =                  2058.43
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                    3.4.2
+ Compile date    =              04 Dec 2026
+
+ Compile options:
+    FC           = gfortran
+    FLINK        = $(FC)
+    F_LIB        = /root/CXLMemUring/build/nas-llc-smt0/nas_ll...
+    F_INC        = (none)
+    FFLAGS       = -O3 -g -march=native -fopenmp
+    FLINKFLAGS   = $(FFLAGS) -Wl,--wrap=timer_start_,--wrap=ti...
+    RAND         = (none)
+
+
+ Please send all errors/feedbacks to:
+
+ NPB Development Team
+ npb@nas.nasa.gov
+
+

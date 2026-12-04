@@ -1,5 +1,5 @@
-NAS LLC measurements: PARTIAL SNAPSHOT
-Completed records: 5 / 9
+NAS LLC measurements: COMPLETE
+Completed records: 9 / 9
 Current workload: none
 
 Scope: SMT0-origin coherent L3 request miss ratio during standard NPB timed region; CPUs 0-23
@@ -13,6 +13,10 @@ mg.D         1 True          93.957        26.459          2.988        0.879 Fa
 cg.D         1 True          21.361        16.315          0.583        1.105 False
 ft.D         1 True          10.555        80.090          0.416        0.786 True
 bt.D         1 True          77.298        10.675         32.383        1.636 False
+sp.D         1 True          96.091        11.177         13.368        0.909 False
+lu.D         1 True          74.977         8.639          2.008        0.297 False
+ua.D         1 True          95.274         7.302          1.723        0.185 False
+ep.E         1 True           0.122         0.027          0.400       36.652 False
 
 Use stdout.txt to inspect standard NAS verification; llc.json contains raw per-CCX counts.
 Peak RSS is measured across the full process. NUMA placement is sampled during the timed region.

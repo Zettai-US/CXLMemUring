@@ -1,9 +1,10 @@
 # NAS LLC results
 
-This is an **in-progress snapshot**, captured on 2026-12-04. Five of the nine
-full D/E workloads have finished: IS-D, MG-D, CG-D, FT-D and BT-D. All passed
-standard NAS verification. The remaining workloads continue on the source host and are
-listed as pending; missing values are not zero measurements.
+This is a **complete nine-workload snapshot**, captured on 2026-12-04.
+BT-D, CG-D, EP-E, FT-D, IS-D, LU-D, MG-D, SP-D and UA-D all finished their
+full runs and passed standard NAS verification. Completion of the sweep does
+not establish publication quality: eight rows fail the background screening
+check described below.
 
 ![NAS LLC request miss rate](primary/figures/nas_llc_miss_rate.png)
 
@@ -25,12 +26,13 @@ threads during each standard NPB timed region. Sibling SMT1 counts are saved
 separately. Other work on CPUs 0-23 can still contribute.
 
 The measured miss ratios are IS-D 67.647%, MG-D 93.957%, CG-D 21.361%,
-FT-D 10.555%, and BT-D 77.298%. Peak process RSS spans 10.675–80.090 GiB.
+FT-D 10.555%, BT-D 77.298%, SP-D 96.091%, LU-D 74.977%, UA-D 95.274%,
+and EP-E 0.122%. Peak process RSS spans 0.027–80.090 GiB.
 Each workload has one full verified run. FT-D passes the current screening
-checks; the other four are flagged because an estimated idle background rate
-exceeds the 1% threshold. BT-D's idle access estimate is 32.383%, so its ratio
-particularly needs review. No background subtraction or uncertainty estimate
-is applied; these are not yet final publication results.
+checks; the other eight are flagged because an estimated idle background rate
+exceeds the 1% threshold. BT-D's idle access estimate is 32.383%, SP-D's is
+13.368%, and EP-E's idle miss estimate is 36.652%. No background subtraction
+or uncertainty estimate is applied; these are not yet final publication results.
 
 Each completed workload directory includes raw per-CCX counters, idle controls,
 NAS verification output, peak RSS, sampled NUMA placement and cgroup evidence.

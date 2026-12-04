@@ -1,14 +1,9 @@
 {
-  "status": "partial_snapshot",
-  "captured_utc": "2026-12-04T01:49:40.895775+00:00",
+  "status": "complete",
+  "captured_utc": "2026-12-04T05:27:47.461816+00:00",
   "source_directory": "/root/CXLMemUring/profile_results/nas_llc/full_smt0_20261204T003122Z",
-  "completed_records": 5,
+  "completed_records": 9,
   "expected_records": 9,
-  "pending_workloads": [
-    "sp.D",
-    "lu.D",
-    "ua.D",
-    "ep.E"
-  ],
+  "pending_workloads": [],
   "note": "Immutable snapshot of finished records. Pending work may still be running on the source host."
 }
